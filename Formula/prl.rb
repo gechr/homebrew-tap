@@ -4,7 +4,7 @@
 class Prl < Formula
   desc "Interact with GitHub pull requests"
   homepage "https://github.com/gechr/prl"
-  version "0.10.1"
+  version "0.10.2"
   license "MIT"
 
   head do
@@ -15,22 +15,22 @@ class Prl < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/gechr/prl/releases/download/v#{version}/prl_darwin_amd64.tar.gz"
-      sha256 "e87df1ff8720253a9368ee72c0f9b840df7efc668cc5ce250bf67520f2bee5ec"
+      sha256 "85cff6498a6f92d8b62706c562cb160b37e58081dad76a721363a97949f173e6"
     end
     if Hardware::CPU.arm?
       url "https://github.com/gechr/prl/releases/download/v#{version}/prl_darwin_arm64.tar.gz"
-      sha256 "690fa7fd00004879fc80a2f68f71892d2980d39487db773c4a110d192d444884"
+      sha256 "3ccb0ecdd425e6d2922816ea8c73f311af80f2cbcf5c2e12531347f132ab5db7"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/gechr/prl/releases/download/v#{version}/prl_linux_amd64.tar.gz"
-      sha256 "75c79b46cdc24d779b9b6cd43b2c85711492db2ea2562e887294a29424a46a4d"
+      sha256 "f6e2af94963a050b7e8741bebf50b29a7b707321da3168e5cb086c0959c9b1c6"
     end
     if Hardware::CPU.arm?
       url "https://github.com/gechr/prl/releases/download/v#{version}/prl_linux_arm64.tar.gz"
-      sha256 "82419951273eeeb2742e53f341124412e7f2e5019ae650aac38668de60538d88"
+      sha256 "2233c04056623b67a26b5296db15915f7d4862d98125dfc3e799f62f66b7a63c"
     end
   end
 
