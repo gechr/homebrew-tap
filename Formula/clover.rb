@@ -4,7 +4,7 @@
 class Clover < Formula
   desc "Automatically manage version strings across arbitrary files"
   homepage "https://github.com/gechr/clover"
-  version "0.4.13"
+  version "0.4.14"
   license "MIT"
 
   head do
@@ -15,22 +15,22 @@ class Clover < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/gechr/clover/releases/download/v#{version}/clover_darwin_amd64.tar.gz"
-      sha256 "bbf3755201fe3c6a8660e1f7d33496e89e94d6a478358367ed953a894afb1a7d"
+      sha256 "167c89e83a0f526b0f793b678fa66e08d28923160170554a3b7c4e06e7df604c"
     end
     if Hardware::CPU.arm?
       url "https://github.com/gechr/clover/releases/download/v#{version}/clover_darwin_arm64.tar.gz"
-      sha256 "b9a141f408a994c4942ed332a74145e5ae750cef1ad4db0d71741dc4b5f25714"
+      sha256 "0189f4a5ea98d086e52c8ed03d13c3382126e8c136b4164944d3207563dbd1ca"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/gechr/clover/releases/download/v#{version}/clover_linux_amd64.tar.gz"
-      sha256 "48487dfc7186abbbb91b5e10f65f2701242e027585f026cc537054a34286209a"
+      sha256 "6fab8c4fc1489b69e1574b199be56ca32856d332a20e68e67cf59c089c4ca918"
     end
     if Hardware::CPU.arm?
       url "https://github.com/gechr/clover/releases/download/v#{version}/clover_linux_arm64.tar.gz"
-      sha256 "7600094cb5b14c7ccecd5c861e39da75515f4be2958d5ee5fafbffb31342eebd"
+      sha256 "a235b32d4befa2b959bf994e2243e17db8233f1b605ee2d153ea11ca76197fd7"
     end
   end
 
