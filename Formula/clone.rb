@@ -4,7 +4,7 @@
 class Clone < Formula
   desc "Clone GitHub repositories in parallel"
   homepage "https://github.com/gechr/clone"
-  version "0.5.2"
+  version "0.6.0"
   license "MIT"
 
   head do
@@ -15,22 +15,22 @@ class Clone < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/gechr/clone/releases/download/v#{version}/clone_darwin_amd64.tar.gz"
-      sha256 "260eefb1ff00721c6a1d7faaba44f5f9b325a07bcdb0ab34d8acc001b651e22c"
+      sha256 "5c60be8c048f9295cccffdc14a606bd2bba4e7b127aedea145ff6c5976b9f5f3"
     end
     if Hardware::CPU.arm?
       url "https://github.com/gechr/clone/releases/download/v#{version}/clone_darwin_arm64.tar.gz"
-      sha256 "2e2f40cc73ff48842c5fa8e16698220d686eda3cbdcfc8425246096f4cc8e603"
+      sha256 "932a5c2da5239ec6fcf1f26b78f6aeb6a0c90d3c914e7ec05e041521e45cb64f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/gechr/clone/releases/download/v#{version}/clone_linux_amd64.tar.gz"
-      sha256 "b23f6005ea7aad7f139a9f6d5eabe2ead054a6d02f495daba874c1e8ea944773"
+      sha256 "dde7f752f329362981e15a2ad8fd76944908d2097c18eb6c618dbf322fbdbee5"
     end
     if Hardware::CPU.arm?
       url "https://github.com/gechr/clone/releases/download/v#{version}/clone_linux_arm64.tar.gz"
-      sha256 "04a7b0dd470dc35588589598cf1efb864dae2089b6d2b10f317d9f5d171dff65"
+      sha256 "f1a7a23b3f74a8c2d548606e036e6cd3566db403be47ba0fa21ed363207c3d60"
     end
   end
 
